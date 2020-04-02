@@ -26,25 +26,7 @@
     业务内的唯一id生成算法需要做压测，避免可能的重复#需要检查使用场景
     uid需要做混淆处理
 
-服务器Devops相关
 
-    明确版本管理#分支模型
-        master/develop、pre-release、online、features、hotfix
-        明确git操作规范（如熟悉运用merge/stash/cherry-pick等、以及各种最佳实践-changelog...）# 正确的代码提交和合并
-    版本发布
-        停服更新、不停服更新、前端patch/gsp、后端热更、灰度、审核服、混服等（game、battle、global、vms...）# 通用流程
-        自动开服、关服、维护
-        线上正式集群与平台划分#根据channel获取平台
-        有确定的master/pre-release/online测试集群
-    支撑接入
-        日志收集、查询、业务监控
-        运营GM、BI
-
-运营活动可通过后台配置
-
-    要有停服公告机制#global服务不能crash，不能stop/restart
-    明确全服回档、个人回档的解决方案和处理办法
-    玩家数据目前数据库存储是压缩，需要明确运营临时需求解决方案（玩家常用字段不压缩、利用BI统计日志查询、单独写工具从库统计#解压，部分需求可bsh内存查询）
 
 服务器线上解决方案相关/事故#需要快速发现和解决
 
