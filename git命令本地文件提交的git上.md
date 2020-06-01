@@ -1,5 +1,7 @@
 准备
+
 本机安装git
+
 git上建立仓库
 
 采用git bash
